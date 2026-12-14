@@ -51,6 +51,10 @@ disabled = false
 [character]
 success_symbol = "[➜](fg:color_green)"
 error_symbol = "[➜](fg:color_red)"
+vimcmd_symbol = "[❮](fg:color_aqua)"
+vimcmd_replace_one_symbol = "[❮](fg:color_purple)"
+vimcmd_replace_symbol = "[❮](fg:color_purple)"
+vimcmd_visual_symbol = "[❮](fg:color_yellow)"
 
 
 # Command Duration Configuration

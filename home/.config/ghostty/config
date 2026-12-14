@@ -1,12 +1,17 @@
 fullscreen = true
-
-background-opacity = .9
-
+background-opacity = 0.9
 window-padding-y = 0,0
+cursor-style = block
 
-cursor-style = block 
+# Shell integration (consistent across Ubuntu & Arch; switches cursor for Zsh vi-mode)
+shell-integration = detect
+shell-integration-features = cursor,title,path
 
-# keybinds
+# Split navigation (Ctrl+Shift+h/j/k/l frees Ctrl+h/l for Zsh and Neovim)
+keybind = ctrl+shift+h=goto_split:left
+keybind = ctrl+shift+j=goto_split:down
+keybind = ctrl+shift+k=goto_split:up
+keybind = ctrl+shift+l=goto_split:right
 
-keybind = ctrl+h=goto_split:previous
-keybind = ctrl+l=goto_split:next
+# Insert an editable newline in Zsh multiline commands instead of submitting
+keybind = shift+enter=text:\x1b\r

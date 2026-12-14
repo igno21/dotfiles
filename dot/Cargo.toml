@@ -1,0 +1,11 @@
+[package]
+name = "dot"
+version = "0.1.0"
+edition = "2024"
+description = "Cross-distro dotfiles installer, upgrader, and health checker for Ubuntu and Arch"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
