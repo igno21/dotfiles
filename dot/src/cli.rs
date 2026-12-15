@@ -39,7 +39,7 @@ pub struct UpdateArgs {
     #[arg(short = 'd', long = "dotfiles")]
     pub dotfiles: bool,
 
-    /// Upgrade OS packages (paru/pacman on Arch; apt incl. Ghostty on Ubuntu)
+    /// Upgrade OS packages (paru/pacman on Arch; apt incl. Ghostty on Ubuntu) and Flatpak if installed
     #[arg(short = 's', long = "system")]
     pub system: bool,
 

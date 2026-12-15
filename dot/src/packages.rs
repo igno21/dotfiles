@@ -126,6 +126,12 @@ pub fn upgrade_system(distro: Distro) -> Result<()> {
             runner::run("sudo", &["apt-get", "upgrade", "-y"])?;
         }
     }
+
+    if runner::command_exists("flatpak") {
+        tracing::info!("upgrading Flatpak runtimes and apps");
+        runner::run("flatpak", &["update", "-y"])?;
+    }
+
     tracing::info!("system packages upgraded");
     Ok(())
 }

@@ -41,7 +41,7 @@ Once installed in `~/.cargo/bin/dot`, you can run `dot` from any directory:
 ```bash
 dot update              # dotfiles + OS packages + standalone tools + Neovim
 dot update -d           # git pull --ff-only + re-stow + rebuild dot if changed
-dot update -s           # paru/pacman -Syu (Arch) or apt upgrade incl. Ghostty (Ubuntu)
+dot update -s           # paru/pacman -Syu (Arch) or apt upgrade incl. Ghostty (Ubuntu), plus flatpak update if installed
 dot update -t           # Ubuntu Neovim/Starship releases, rustup, and dot self-rebuild
 dot update -n           # Lazy! sync + MasonToolsUpdateSync
 dot stow                # re-stow symlinks into $HOME (backing up conflicts)
